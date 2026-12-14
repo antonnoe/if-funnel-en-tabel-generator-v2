@@ -25,7 +25,7 @@ Platte HTML, CSS en JavaScript, één serverless-functie (Node, ES-modules) op V
 ## Externe diensten en namen van omgevingsvariabelen
 - Vercel Blob (opslag van gegevens en back-ups). De toegangsvariabele van Blob (standaardnaam BLOB_READ_WRITE_TOKEN) wordt door het pakket zelf gelezen en staat niet in de code.
 - ADMIN_PASSWORD: wachtwoord voor het beheer, verstuurd als Bearer-token.
-- Fonts van Google Fonts, links naar infofrankrijk.com (registreren, aanmelden) en YouTube-insluiting in de tabel.
+- Lettertypen zelf gehost (fonts/), links naar infofrankrijk.com (registreren, aanmelden) en YouTube-insluiting in de tabel.
 
 ## Hoe het live gaat
 Vercel, met routes uit vercel.json (versie 2): /api/* naar de functie, /embed, /embed/tiles, /embed/table, /admin en / naar de HTML-pagina's. Geen workflow in de repo.
